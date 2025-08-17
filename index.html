@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <!-- adding fonts to css -->
+  <link rel="stylesheet" href="CSS/fonts.css">
+  <!-- displays site properly based on user's device -->
+  <link media="screen and (min-width: 700px)" rel="stylesheet" href="CSS/style.css">
+  <!-- desktop design -->
+  <link media="screen and (max-width: 700px)" rel="stylesheet" href="CSS/mobile.css">
+  <!-- mobile design  -->
+  <title>Product list with cart</title>
+
+  <style>
+    .attribution {
+      position: fixed;
+      bottom: 20px;
+      width: 100%;
+      place-content: center;
+      z-index: 10;
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="menu">
+    <h1 class="title">Desserts</h1>
+    <div class="menu-list">
+
+    </div>
+  </div>
+  <div class="cart">
+    <h5>Your Cart (<span class="cart-items-count">0</span>)</h5>
+    Your added items will appear here
+  </div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Abdallah A.</a>.
+  </div>
+
+  <script src="JS/takeData.js"></script>
+  <script src="JS/main.js"></script>
+</body>
+
+</html>
